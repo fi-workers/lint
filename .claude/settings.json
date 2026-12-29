@@ -8,9 +8,6 @@
     }
   },
   "enabledPlugins": {
-    "pr-reviewer@fi-workers-marketplace": true,
-    "codex-reviewer@fi-workers-marketplace": true,
-    "clean-architecture@fi-workers-marketplace": true,
-    "kent-beck-style@fi-workers-marketplace": true
+    "fi-workers-standards@fi-workers-marketplace": true
   }
 }
